@@ -2,7 +2,7 @@
   "devDependencies": {
     "@react-native/eslint-config": "^0.72.1",
     "@types/node": "^18.15.11",
-    "esbuild": "^0.17.11",
+    "esbuild": "^0.28.1",
     "eslint": "^8.35.0",
     "prettier": "^2.5.1",
     "tsc-watch": "^6.0.0",
